@@ -62,14 +62,13 @@
 <font size="25"><b>5. Do not team with security</b></font>
 
 
-<font size="25"><b>6. Remaining outside security spawn exit doors is prohibited</b></font>
+<font size="25"><b>6. Camping outside security spawn exit doors is prohibited</b></font>
 
   <b>a.</b> The following security zone doors are considered security spawn exits:
       <b>i.</b> Sector A cafeteria
       <b>ii.</b> Sector B cafeteria
       <b>iii.</b> Sector C hallway (opposite Bunker A2)
-      <b>iv.</b> Warhead zone
-  <b>b.</b> The exit doors in the <b>warhead zone</b> and <b>surface zone</b> are exempt from this rule and may be camped.
+      <b>iv.</b> Maintenance hallways
 
 
 <font size="25"><b>7. Do not use avatars that give combat superiority (small packages, etc.)</b></font>
